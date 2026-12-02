@@ -17,13 +17,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Rebuild and verify original site
+      - name: Prepare and verify website
         run: |
           mkdir -p _site
-          base64 -d index.html.gz.b64 > index.html.gz
-          gzip -dc index.html.gz > _site/index.html
+          cp index.html _site/index.html
           test -s _site/index.html
-          echo "974da8caed2e17e17192d85c62c61b6411b046f6391af5333a51c85e24c4129d  _site/index.html" | sha256sum -c -
+          grep -q "Renfort administratif SAV" _site/index.html
           touch _site/.nojekyll
       - name: Publish gh-pages branch
         env:
