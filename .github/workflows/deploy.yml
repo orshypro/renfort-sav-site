@@ -34,6 +34,7 @@ jobs:
             exit 1
           fi
           test -s _site/index.html
+          echo "974da8caed2e17e17192d85c62c61b6411b046f6391af5333a51c85e24c4129d  _site/index.html" | sha256sum -c -
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
         with:
