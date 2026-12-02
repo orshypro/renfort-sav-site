@@ -1,4 +1,4 @@
-name: Build and publish static site
+name: Build and publish static site # deployment verified
 
 on:
   push:
