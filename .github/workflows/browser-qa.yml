@@ -38,6 +38,7 @@ jobs:
         env:
           PUBLIC_URL: https://orshypro.github.io/renfort-sav-site/
         run: |
+          mkdir -p screenshots
           cat > browser-qa.cjs <<'EOF'
           const { chromium } = require('playwright');
 
@@ -81,6 +82,9 @@ jobs:
                 }));
                 record('No horizontal overflow at ' + width + 'px', dimensions.page <= dimensions.viewport + 1,
                   dimensions.page + 'px / ' + dimensions.viewport + 'px');
+                if ([375, 1280].includes(width)) {
+                  await page.screenshot({ path: 'screenshots/renfort-sav-' + width + '.png', fullPage: true });
+                }
               }
 
               const disabledActions = await page.locator('[aria-disabled="true"], button:disabled').count();
@@ -106,5 +110,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: renfort-sav-browser-qa
-          path: browser-qa.cjs
+          path: |
+            browser-qa.cjs
+            screenshots/*.png
           retention-days: 14
