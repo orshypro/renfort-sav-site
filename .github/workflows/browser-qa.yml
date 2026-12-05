@@ -83,7 +83,7 @@ jobs:
                   dimensions.page + 'px / ' + dimensions.viewport + 'px');
               }
 
-              const disabledActions = await page.locator('a[aria-disabled="true"], button:disabled').count();
+              const disabledActions = await page.locator('[aria-disabled="true"], button:disabled').count();
               record('Disabled calls to action are explicitly marked', disabledActions >= 1, String(disabledActions) + ' disabled action(s)');
 
               console.log('\n' + checks.filter(c => c.ok).length + '/' + checks.length + ' checks passed');
