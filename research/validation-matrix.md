@@ -14,7 +14,7 @@ Cette hypothèse n'est pas validée. Renfort SAV ne doit pas être présenté co
 2. Reconstituer les étapes réellement effectuées et les outils utilisés.
 3. Identifier une ressaisie, attente, information manquante ou tâche de suivi répétée.
 4. Quantifier fréquence et temps passé ; noter comment l'estimation est obtenue.
-5. Vérifier si une fonction existante du logiciel pourrait déjà résoudre le problème.
+5. Vérifier si une fonction existante du logiciel pourrait déjà résoudre ce point.
 6. Identifier ce qui pourrait être préparé par un renfort administratif sans décision technique, garantie, remboursement, délai ou contact client final.
 7. Demander quelles données et quels accès seraient refusés ; privilégier un test fictif ou anonymisé.
 8. Ne présenter aucune offre ni prix avant d'avoir compris le problème. Un intérêt poli n'est pas une intention d'achat.
@@ -51,3 +51,9 @@ Cette hypothèse n'est pas validée. Renfort SAV ne doit pas être présenté co
 ## État au 10 décembre 2026
 
 Aucun entretien ni besoin solvable confirmé. La matrice est un outil de collecte future, pas une preuve de demande. Prochaine étape : obtenir l'approbation explicite d'un lot d'entretiens avant tout contact, puis remplir les trois colonnes uniquement avec des faits anonymisés.
+
+## Mise à jour — 11 décembre 2026
+
+Un exercice complémentaire entièrement fictif a été ajouté dans [research/synthetic-case-review.md](./synthetic-case-review.md), commit `5998738cd97ad0068820dff3bfa74e2391f84c16`. Il comporte cinq dossiers synthétiques, trois anomalies attendues et deux cas sans alerte. Le fichier a été relu sur GitHub après création. Il sert à vérifier la cohérence du protocole sans données personnelles ni action automatique.
+
+Statut inchangé : aucune validation terrain, aucune intention d'achat, aucune capacité de traitement de dossiers réels. Prochaine amélioration utile : convertir ces règles en test déterministe automatisé, puis demander l'approbation d'un lot de trois entretiens avant tout contact.
