@@ -1,11 +1,12 @@
 /**
  * Deterministic acceptance test for the synthetic Renfort SAV review exercise.
+ * Fixed scenario date: 2026-12-11 (DEMO-005 is due today).
  * Run with: node research/check-synthetic-cases.mjs
  * No network, customer data, or automatic record mutation.
  */
 import assert from 'node:assert/strict';
 
-const exerciseDate = '2026-12-12';
+const exerciseDate = '2026-12-11';
 const cases = [
   { ref: 'DEMO-001', owner: 'Équipe A', nextAction: 'Confirmer réception pièce', due: '2026-12-12', status: 'En attente' },
   { ref: 'DEMO-002', owner: '', nextAction: '', due: '2026-12-08', status: 'Nouveau' },
