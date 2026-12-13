@@ -57,3 +57,11 @@ Aucun entretien ni besoin solvable confirmé. La matrice est un outil de collect
 Un exercice complémentaire entièrement fictif a été ajouté dans [research/synthetic-case-review.md](./synthetic-case-review.md), commit `5998738cd97ad0068820dff3bfa74e2391f84c16`. Il comporte cinq dossiers synthétiques, trois anomalies attendues et deux cas sans alerte. Le fichier a été relu sur GitHub après création. Il sert à vérifier la cohérence du protocole sans données personnelles ni action automatique.
 
 Statut inchangé : aucune validation terrain, aucune intention d'achat, aucune capacité de traitement de dossiers réels. Prochaine amélioration utile : convertir ces règles en test déterministe automatisé, puis demander l'approbation d'un lot de trois entretiens avant tout contact.
+
+## Revue de statut — 13 décembre 2026
+
+- Relecture de `main/index.html` : la page publique conserve `noindex,nofollow`, le bandeau « phase d'étude » et l'indication explicite qu'aucune prestation n'est commercialisée. Elle ne doit pas être utilisée comme page de vente ni comme preuve d'un service disponible.
+- Relecture de cette matrice et du script `research/check-synthetic-cases.mjs` sur la branche de recherche : les trois entretiens restent entièrement vierges. Le script est un exercice déterministe daté du 11 décembre 2026, sur cinq dossiers fictifs ; il n'est ni un test de dossiers réels ni une capacité de production.
+- Aucun entretien, contact, rendez-vous, problème client quantifié ou intérêt pour un pilote payant n'a été vérifié au 13 décembre.
+- Décision : conserver le gel du développement produit. Ne pas ajouter de backend, intégration ou automatisation avant un lot d'entretiens explicitement approuvé et des preuves de demande selon la règle de décision ci-dessus.
+- Prochaine étape : obtenir l'approbation explicite d'un lot précis de trois entretiens ; ensuite seulement, qualifier les entreprises, vérifier leurs outils actuels et remplir la matrice avec des faits anonymisés.
